@@ -1,0 +1,6 @@
+{
+  "browserDataDir": "./user_data",
+  "outputDir": "./outputs",
+  "inputDir": "./inputs",
+  "headless": true
+}
